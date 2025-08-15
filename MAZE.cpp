@@ -54,6 +54,7 @@ do{
 }while(grid[playerX][playerY] != 'G' && grid[playerX][playerY] != 'E');
 
   std::cout << " You used: " << moves << " moves.";
+  std::cout << "You collected : " << score << " * " << '\n';
 
     return 0;
 }
@@ -156,4 +157,5 @@ if(newX >=0 && newX < 12 && newY >= 0 && newY < 12){
       }
     }
   return 0;
+
 }
